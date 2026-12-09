@@ -1,0 +1,26 @@
+# Backups
+**/Backup/
+
+# Autosaves & Crash Dumps
+**/CrashAutoSave.*
+*.dmp
+*Autosave*.toe
+
+# Increment files on save (e.g., project.1.toe, project.2.toe)
+**/*.*.toe
+
+# TouchDesigner import cache
+**/TDImportCache/
+
+# Logs
+*.log
+**/logs/
+
+# Python / build artifacts
+__pycache__/
+*.pyc
+*.pyo
+
+# OS generated files
+.DS_Store
+Thumbs.db
